@@ -21,6 +21,6 @@ Find the correct cats (flags) and give them back to Boe.
 
 ### 🗝️ Example Flags
 ```
-kitty{this is example flag format}
+kitty{this is the example flag format}
 kitty{with_a_blood,color_is_White}
 ```
